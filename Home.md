@@ -1,0 +1,24 @@
+# Workflow Overview
+Welcome to the RNA-seq workflow repository! This repository is intended to provide a streamlined high power computing (HPC) automated workflow template for bulk RNA-seq analysis for paired-end reads. In other words, it automates the steps of RNA-seq analysis, so a user doesn't have to code them from scratch. Currently, it has been designed for the Anvil supercomputer and does not require extensive knowledge of programming, the command line, or HPC to use. It includes six automated steps and an associated file structure. 
+
+A user can clone the repo and run the HPC RNA-Seq user interface to:
+* setup their workflow
+* edit options for each step
+* create a script to perform the step 
+* run the script as a job on the supercomputer
+* create output from their jobs
+
+
+## Workflow Steps:
+The following steps outline what processes the workflow performs and with what tools.
+1. Quality assessments of raw reads with _fastqc_
+2. Trimming raw reads with _trimmomatic_
+3. Mapping raw reads to an indexed genome with _hisat2_
+4. Quantifying gene expression with _featureCounts_
+5. Gene Expression Analysis using _R_
+6. Function Enrichment Analysis using _R_
+
+## File Structure:
+The file structure shows the top-level directories including where the user would place their data, where they can find the output for each step, and how they can run the user interface. For a more detailed file structure, go (here - add link later).
+
+![image](https://github.com/user-attachments/assets/3fa35380-f8a8-4e73-a59e-f0d7a3a793ef)
