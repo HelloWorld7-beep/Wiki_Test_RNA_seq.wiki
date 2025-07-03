@@ -9,7 +9,7 @@ A user can clone the repo and run the HPC RNA-Seq user interface to:
 * create output from their jobs
 
 
-## Workflow Steps:
+## Workflow Steps
 The following steps outline what processes the workflow performs and with what tools.
 1. Quality assessments of raw reads with _fastqc_
 2. Trimming raw reads with _trimmomatic_
@@ -18,7 +18,7 @@ The following steps outline what processes the workflow performs and with what t
 5. Gene Expression Analysis using _R_
 6. Function Enrichment Analysis using _R_
 
-## File Structure:
+## File Structure
 The file structure shows the top-level directories including where the user would place their data, where they can find the output for each step, and how they can run the user interface. For a more detailed file structure, go (here - add link later).
 
 ![image](https://github.com/user-attachments/assets/3fa35380-f8a8-4e73-a59e-f0d7a3a793ef)
