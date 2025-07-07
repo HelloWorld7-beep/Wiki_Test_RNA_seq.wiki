@@ -1,6 +1,7 @@
 # Table of Contents
 * [Getting Started](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#getting-started)
 * [Using the Console User Interface](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#using-the-console-user-interface)
+* [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions/_edit#retrieving-your-output)
 
 # Getting Started
 
