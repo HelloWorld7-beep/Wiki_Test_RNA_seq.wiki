@@ -1,4 +1,4 @@
-## Getting Started
+# Getting Started
 
 ### 1. Clone the github repository into an appropriate directory. 
 a. Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand](https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
@@ -33,7 +33,7 @@ Congrats! This user interface will take you through all of the steps of the work
 ***
 
 
-## Using the Console User Interface
+# Using the Console User Interface
 
 ### 1. Starting the workflow
 a. Select the Start button
