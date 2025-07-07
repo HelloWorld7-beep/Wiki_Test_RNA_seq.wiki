@@ -83,7 +83,7 @@ The steps are provided below or for more detailed instructions, you can go [here
                 
                  
 
-* Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
+* Use [SFTP](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
 
 **b.** Place or import your annotation file (gtf file) and reference genome (fa file) into the data workflow folder. You have multiple options:
@@ -107,7 +107,7 @@ The steps are provided below or for more detailed instructions, you can go [here
                  5. Select the folder that matches your workflow label.
                  6. Select upload in the top right or drag and drop files in.
 
-* Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
+* Use [SFTP](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
 
 ***
@@ -166,21 +166,30 @@ Below are steps for retrieving Step 1's output.
 There are multiple options for getting to the output:
 * On demand
 
+For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
+
                  1. Select Files at the top from the On demand dashboard.
                  2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
                  3. Select the HPC-RNA-seq folder.
                  4. Select 1_quality.
                  5. Select the folder that matches your workflow label,  ex: arabidopsis_thaliana
 
-* sftp
+* [SFTP](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
-                 Use the path 1_quality/workflow_label, ex: 1_quality/arabidopsis_thaliana
+                 Use the path for ../1_quality/workflow_label, ex: ../1_quality/arabidopsis_thaliana
+
+                 *You can get the absolute path by changing to the 1_quality/workflow_label folder and using pwd.
 
 ### 2. Viewing and downloading the output
 * On demand
+
+For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
 
                 1. Select the three dots next to your desired file.
                 2. Select download
                 *For multiple files, select the checkbox next to each desired file and select download at the top of the page.
 
+* [SFTP](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
+
+                Files can be viewed locally after using sftp
 
