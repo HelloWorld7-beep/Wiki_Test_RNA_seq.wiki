@@ -53,3 +53,17 @@ The following shows an example for importing data into a data workflow folder us
 ***
 
 # Exporting Data
+
+The following shows an example for downloading the output from step 1 using on demand.
+
+Repeat steps 1 -3 from the Importing section above to get to the correct directory on on demand.
+
+
+***
+
+**1. Select 1_quality** 
+
+![image](https://github.com/user-attachments/assets/ec07f9f7-4c54-4611-8d10-099aa7f07b44)
+
+
+***
