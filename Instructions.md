@@ -1,5 +1,7 @@
 # Getting Started
 
+***
+
 ### 1. Clone the github repository
 a. Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand](https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
 
@@ -16,6 +18,9 @@ b. Navigate to an appropriate directory to clone the repository. We recommend th
 c. Once in your desired folder, you can now clone the repo. 
 
 * Type `git clone (add link here)`.
+
+
+***
 
 ### 2. Change to the HPC-RNA-seq workflow directory
 
