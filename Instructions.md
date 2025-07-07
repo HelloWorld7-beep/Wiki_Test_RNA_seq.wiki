@@ -166,7 +166,7 @@ Below are steps for retrieving Step 1's output.
 There are multiple options for getting to the output:
 * On demand
 
-For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
+For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand#exporting-data).
 
                  1. Select Files at the top from the On demand dashboard.
                  2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
@@ -183,7 +183,7 @@ For more detailed instructions, you can go [here](https://github.com/HelloWorld7
 ### 2. Viewing and downloading the output
 * On demand
 
-For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
+For more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand#exporting-data).
 
                 1. Select the three dots next to your desired file.
                 2. Select download
