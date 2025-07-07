@@ -147,6 +147,6 @@ The job status page is static, so it must be manually updated by pressing the Up
 
 ![image](https://github.com/user-attachments/assets/5f74c6e8-4f7e-4884-8998-8a2268568d52)
 
-
+From here, you can follow the same process for each step. It is important to note that as of now, each step relies on the previous step, so you must wait until one step is finished to run the next one.
 
 
