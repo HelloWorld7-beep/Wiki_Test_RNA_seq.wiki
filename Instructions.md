@@ -150,3 +150,7 @@ The job status page is static, so it must be manually updated by pressing the Up
 From here, you can follow the same process for each step. It is important to note that as of now, each step relies on the previous step, so you must wait until one step is finished to run the next one.
 
 
+***
+
+# Retrieving your output
+There are multiple ways to get the output of each step. The first thing to note is the file structure of the workflow.
