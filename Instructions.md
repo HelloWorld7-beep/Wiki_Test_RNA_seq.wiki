@@ -134,7 +134,7 @@ The job status page will show you the jobs that are currently in the queue. They
 
 d. Update the job status page
 
-The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running.
+The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. For more information about jobs, go [here].
 
 ![image](https://github.com/user-attachments/assets/5f74c6e8-4f7e-4884-8998-8a2268568d52)
 
