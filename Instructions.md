@@ -26,6 +26,9 @@ c. Once in your desired folder, you can now clone the repo.
 
 a. Type `cd HPC-RNA-seq`.
 
+
+***
+
 ### 3. Run the console user interface.
 
 a. Type `module load conda`
@@ -44,6 +47,9 @@ Congrats! This user interface will take you through all of the steps of the work
 a. Select the Start button
 ![image](https://github.com/user-attachments/assets/7378a5e8-da22-4e00-98b5-22fe7eacbf18)
 
+***
+
+
 ### 2. Setup the workflow
 We will call the page with the steps our main menu for the remainder of the instructions.
 
@@ -59,6 +65,8 @@ b. Type in your username and a label for your workflow. Optionally, you may type
 c. Select the Submit button. Instructions will appear at the bottom once submitted.
 
 ![image](https://github.com/user-attachments/assets/cdec8caa-ce46-4ed0-a094-245cb11ec501)
+
+***
 
 ### 3. Importing data
 a. Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
@@ -102,6 +110,8 @@ The steps are provided below or for more detailed instructions, you can go [here
 * Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
 
+***
+
 ### 4. Going through the steps
 The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
 
@@ -114,6 +124,8 @@ b. Select the Run button. This sent a job to Anvil's job queue.
 ![image](https://github.com/user-attachments/assets/400aeb40-e4d9-44b8-baf3-4e6f7380193a)
 
 ![image](https://github.com/user-attachments/assets/7e0963f5-3526-40f5-b697-550a007ff17b)
+
+***
 
 ### 5. Checking a step's job status
 
