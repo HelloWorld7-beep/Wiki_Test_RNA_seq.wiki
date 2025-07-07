@@ -70,9 +70,8 @@ The steps are provided below or for more detailed instructions, you can go [here
                 
                  
 
-* Use sftp (Secure File Transfer Protocol)
+* Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
-Instructions can be found [here - add link].
 
 b. Place or import your annotation file (gtf file) and reference genome (fa file) into the data workflow folder. You have multiple options:
 * import the data using a link
@@ -95,9 +94,8 @@ The steps are provided below or for more detailed instructions, you can go [here
                  5. Select the folder that matches your workflow label.
                  6. Select upload in the top right or drag and drop files in.
 
-* sftp (Secure File Transfer Protocol)
+* Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
-Instructions can be found [here - add link].
 
 ### 4. Going through the steps
 The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
