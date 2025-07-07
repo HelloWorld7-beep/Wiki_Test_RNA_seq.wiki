@@ -55,7 +55,7 @@ c. Select the Submit button. Instructions will appear at the bottom once submitt
 
 ![image](https://github.com/user-attachments/assets/cdec8caa-ce46-4ed0-a094-245cb11ec501)
 
-### Importing data
+### 3. Importing data
 a. Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
 * Use On demand 
 
@@ -99,7 +99,7 @@ The steps are provided below or for more detailed instructions, you can go [here
 
 Instructions can be found [here - add link].
 
-### Going through the steps
+### 4. Going through the steps
 The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
 
 a. Select Step 1
@@ -112,7 +112,7 @@ b. Select the Run button. This sent a job to Anvil's job queue.
 
 ![image](https://github.com/user-attachments/assets/7e0963f5-3526-40f5-b697-550a007ff17b)
 
-### Checking a step's job status
+### 5. Checking a step's job status
 
 a. Go to the main menu
 
