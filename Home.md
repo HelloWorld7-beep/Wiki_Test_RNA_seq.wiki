@@ -6,10 +6,16 @@ A user can clone the repo and run the HPC RNA-Seq user interface to:
 * edit options for each step
 * create a script to perform the step 
 * run the script as a job on the supercomputer
-* create output from their jobs
+* retrieve output from their jobs
+
+## Goals
+The first half of the workflow determines the sequence of bases and quantity of RNA molecules in a sample at a given time. The second half uses this information to determine:
+1. The number of reads associated with a gene (**Quantifying Gene Expression**)
+2. The difference in gene expression between groups (**Differential Expression Analysis**)
+3. If genes are overrepresented compared to what’s expected (**Gene enrichment analysis**)
 
 
-## Workflow Steps
+## Steps
 The following steps outline what processes the workflow performs and with what tools.
 1. Quality assessments of raw reads with _fastqc_
 2. Trimming raw reads with _trimmomatic_
