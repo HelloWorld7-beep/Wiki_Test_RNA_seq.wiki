@@ -65,7 +65,7 @@ c. Select the Submit button. Instructions will appear at the bottom once submitt
 a. Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
 * Use On demand 
 
-The steps are provided below or for more detailed instructions, you can go [here - add link]
+The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
 
                  1. Select Files at the top from the On demand dashboard.
                  2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
@@ -83,7 +83,7 @@ Instructions can be found [here - add link].
 b. Place or import your annotation file (gtf file) and reference genome (fa file) into the data workflow folder. You have multiple options:
 * import the data using a link
 
-The steps are provided below or for more detailed instructions, you can go [here - add link]
+The steps are provided below or for more detailed instructions, you can go ...
 
                  1. Press the back button on the setup page to return to the main menu.
                  2. Select the import data button at the bottom.
@@ -92,7 +92,7 @@ The steps are provided below or for more detailed instructions, you can go [here
              
 * use On demand
 
-The steps are provided below or for more detailed instructions, you can go [here - add link]
+The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
 
                  1. Select Files at the top from the On demand dashboard.
                  2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
