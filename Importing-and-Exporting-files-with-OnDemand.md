@@ -1,3 +1,5 @@
+
+
 # Importing Data
 
 The following shows an example for importing data into a data workflow folder using on demand.
@@ -67,3 +69,48 @@ Repeat steps 1 -3 from the Importing section above to get to the correct directo
 
 
 ***
+
+**2. Select workflow label folder**
+
+![image](https://github.com/user-attachments/assets/956bf8ff-07c6-446b-a99c-0587e40d6448)
+
+
+***
+
+**3. Select three dots next to desired file**
+
+![image](https://github.com/user-attachments/assets/9003a1da-7194-4a42-9ea2-2bfc7ab964ce)
+
+
+***
+
+**4. Select download**
+
+![image](https://github.com/user-attachments/assets/6e91506c-11e7-409c-97a0-7b96b37d7746)
+
+
+***
+
+**5. Open the file from wherever the file was downloaded (likely in the downloads folder on your local machine).**
+
+Here is an example of output for Step 1.
+
+![image](https://github.com/user-attachments/assets/e7778ae5-519b-4d0a-ab4c-b7a6ca320f3a)
+
+***
+
+**Downloading multiple files from the folder**
+
+If you want to download multiple files at a time, you can try this as well:
+
+a. Select the checkboxes next to each desired file
+
+![image](https://github.com/user-attachments/assets/688e556a-e05b-48eb-93db-3eae398f408b)
+
+b. Select the download button
+
+![image](https://github.com/user-attachments/assets/d1fc0ab4-d369-4ec7-bbed-abf67da79ea1)
+
+
+
+
