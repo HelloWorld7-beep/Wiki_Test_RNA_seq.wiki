@@ -1,2 +1,2 @@
-* [Workflow Introduction](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki)
+* [Workflow Overview](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki)
 * [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
