@@ -10,3 +10,4 @@
 
 ## Additional Help
 * [Tips](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Tips)
+* [Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Troubleshooting)
