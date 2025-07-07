@@ -158,3 +158,19 @@ There are multiple ways to get the output of each step. The first thing to note 
 ![image](https://github.com/user-attachments/assets/f301ed60-25d1-4c8c-97cf-764d09bec9cf)
 
 For each step, you can find the associated output under the folder that matches the step. For example, the step 1 output which includes quality assessments of your raw reads will be located under the folder _1_quality_ inside a folder named after your workflow label.
+
+Below are steps for retrieving Step 1's output.
+
+### 1. Finding the output
+
+There are multiple options for getting to the output:
+* On demand
+                 1. Select Files at the top from the On demand dashboard.
+                 2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
+                 3. Select the HPC-RNA-seq folder.
+                 4. Select 0_setup.
+                 5. Select the folder that matches your workflow label.
+* sftp
+* command-line
+                 1. Exit the user interface or open a new tab in the terminal
+                 2. Type cd
