@@ -3,11 +3,11 @@
 ***
 
 ### 1. Clone the github repository
-a. Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand](https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
+**a.** Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand](https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
 
 ![image](https://github.com/user-attachments/assets/035eb153-9228-475a-99ff-92e287a27b00)
 
-b. Navigate to an appropriate directory to clone the repository. We recommend the project directory for Anvil.
+**b.** Navigate to an appropriate directory to clone the repository. We recommend the project directory for Anvil.
 
 * To change to the project directory, type `cd $PROJECT`. 
 
@@ -15,7 +15,7 @@ b. Navigate to an appropriate directory to clone the repository. We recommend th
 
 * To change to a subfolder in the project directory, type `cd` and the name of a directory that you see in `ls`. Additional commands can be found [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Basic-Linux-Commands).
 
-c. Once in your desired folder, you can now clone the repo. 
+**c.** Once in your desired folder, you can now clone the repo. 
 
 * Type `git clone (add link here)`.
 
@@ -24,16 +24,16 @@ c. Once in your desired folder, you can now clone the repo.
 
 ### 2. Change to the HPC-RNA-seq workflow directory
 
-a. Type `cd HPC-RNA-seq`.
+**a.** Type `cd HPC-RNA-seq`.
 
 
 ***
 
 ### 3. Run the console user interface.
 
-a. Type `module load conda`
+**a.** Type `module load conda`
 
-b. Type `python HPC_RNA_seq_interface.py`
+**b.** Type `python HPC_RNA_seq_interface.py`
 
 Congrats! This user interface will take you through all of the steps of the workflow.
 
@@ -44,7 +44,7 @@ Congrats! This user interface will take you through all of the steps of the work
 # Using the Console User Interface
 
 ### 1. Starting the workflow
-a. Select the Start button
+**a.** Select the Start button
 ![image](https://github.com/user-attachments/assets/7378a5e8-da22-4e00-98b5-22fe7eacbf18)
 
 ***
@@ -53,23 +53,23 @@ a. Select the Start button
 ### 2. Setup the workflow
 We will call the page with the steps our main menu for the remainder of the instructions.
 
-a. Select the Setup button
+**a.** Select the Setup button
 ![image](https://github.com/user-attachments/assets/f04be179-6056-4ecf-acc4-5bb19f0fabbd)
 
-b. Type in your username and a label for your workflow. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
+**b.** Type in your username and a label for your workflow. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
 * Your username is in the format _x-username_. It is listed in the top right of onDemand.
 * The workflow label will be used to create new folders to keep track of your data for this run of the workflow. For example, if you are using Arabidopsis Thaliana data, then you might call your workflow label arabidopsis_thaliana.
 
 ![image](https://github.com/user-attachments/assets/0df2dfd6-2584-4c93-ba4b-bbc9782426b2)
 
-c. Select the Submit button. Instructions will appear at the bottom once submitted.
+**c.** Select the Submit button. Instructions will appear at the bottom once submitted.
 
 ![image](https://github.com/user-attachments/assets/cdec8caa-ce46-4ed0-a094-245cb11ec501)
 
 ***
 
 ### 3. Importing data
-a. Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
+**a.** Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
 * Use On demand 
 
 The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
@@ -86,10 +86,10 @@ The steps are provided below or for more detailed instructions, you can go [here
 * Use [sftp](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/SFTP) (Secure File Transfer Protocol)
 
 
-b. Place or import your annotation file (gtf file) and reference genome (fa file) into the data workflow folder. You have multiple options:
+**b.** Place or import your annotation file (gtf file) and reference genome (fa file) into the data workflow folder. You have multiple options:
 * import the data using a link
 
-The steps are provided below or for more detailed instructions, you can go ...
+The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link).
 
                  1. Press the back button on the setup page to return to the main menu.
                  2. Select the import data button at the bottom.
@@ -115,11 +115,11 @@ The steps are provided below or for more detailed instructions, you can go [here
 ### 4. Going through the steps
 The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
 
-a. Select Step 1
+**a.** Select Step 1
 
 ![image](https://github.com/user-attachments/assets/46c99c54-657a-4885-9109-8aec43c109cc)
 
-b. Select the Run button. This sent a job to Anvil's job queue.
+**b.** Select the Run button. This sent a job to Anvil's job queue.
 
 ![image](https://github.com/user-attachments/assets/400aeb40-e4d9-44b8-baf3-4e6f7380193a)
 
@@ -129,19 +129,19 @@ b. Select the Run button. This sent a job to Anvil's job queue.
 
 ### 5. Checking a step's job status
 
-a. Go to the main menu
+**a.** Go to the main menu
 
-b. Select the View/Cancel jobs button
+**b.** Select the View/Cancel jobs button
 
 ![image](https://github.com/user-attachments/assets/91879f16-9278-4970-8e36-08d32c8bab87)
 
-c. View the job
+**c.** View the job
 
 The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job, the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
 
 ![image](https://github.com/user-attachments/assets/47639358-c93b-4a79-b2ca-0a7370327175)
 
-d. Update the job status page
+**d.** Update the job status page
 
 The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. For more information about jobs, go [here].
 
