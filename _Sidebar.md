@@ -3,3 +3,4 @@
 * [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
 
 ## Help Resources
+* [Basic Linux Commands](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Basic-Linux-Commands)
