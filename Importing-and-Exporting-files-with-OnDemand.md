@@ -1,5 +1,6 @@
 # Table of Contents
 * [Importing data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand#importing-data)
+* [Exporting data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand#exporting-data)
 
 # Importing Data
 
