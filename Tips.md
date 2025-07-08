@@ -1,6 +1,6 @@
 ### Copying inside the user interface
 * For many terminals, you can copy things in the user interface using `Ctrl + shift + c`.
-* For git bash, you can highlight things using shift then use `Ctrl + Shift + c`.
+* For git bash, you can highlight things by holding down `shift `then use `Ctrl + Shift + c`.
 
 ### Pasting inside the user interface
 * For many terminals, you can use `Ctrl + v` to paste.
