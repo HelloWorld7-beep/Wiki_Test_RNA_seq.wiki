@@ -16,6 +16,6 @@
 * :wrench:[Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Troubleshooting)
 
 ## Advanced
-* Script explanation
-* Versioning
-* Citations
+* :book:Developer Documentation
+* :card_index:Versioning
+* :blue_book:[Citations](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Citations)
