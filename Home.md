@@ -25,6 +25,42 @@ The following steps outline what processes the workflow performs and with what t
 6. Functional Enrichment Analysis using _R_
 
 ## File Structure
-The file structure shows the top-level directories including where the user would place their data, where they can find the output for each step, and how they can run the user interface. For a more detailed file structure, go (here - add link later).
+The file structure shows where the user would place their data, where they can find the output for each step, and how they can run the user interface. 
 
-![image](https://github.com/user-attachments/assets/3fa35380-f8a8-4e73-a59e-f0d7a3a793ef)
+           ├── 📄 HPC_RNA_seq_interface.py
+           ├── 📁 0_setup
+           │       ├── 📄 config_read.py
+           │       ├── 📄 config.sh
+           │       ├── 📄 makeScripts.py
+           │       └── 📄 runCommands.py
+           ├── 📁 1_quality
+           │       ├── 📄 1_quality.sh
+           │       └── workflow_label
+           ├── 📁 2_trimming
+           │       ├── 📄 2_trimming.sh
+           │       └── workflow_label
+           ├── 📁 3_mapping 
+           │       ├── 📄 3A_indexing.sh
+           │       ├── 📄 3B_mapping.sh
+           │       ├── 📄 3C_bam_sort.sh
+           │       └── workflow_label
+           ├── 📁 4_quantification
+           │       ├── 📄 4_quantification.sh
+           │       └── workflow_label
+           ├── 📁 5_diff_exp_analysis
+           │       ├── 📄 5_diff_exp_analysis.sh
+           │       ├── 📄 DGE_analysis.r
+           │       ├── 📄 R_setup.r
+           │       └── workflow_label
+           ├── 📁 6_enrich_analysis
+           │       ├── 📄 6_enrich_analysis.sh
+           │       ├── 📄 enrichment_analysis.r
+           │       └── workflow_label
+           ├── 📁 data
+           │       └── workflow_label
+           │           ├── 📄 reference_genome.gtf
+           │           ├── 📄 reference_genom.fa
+           │           ├── 📄 *.fastq
+           └── 📁 tools
+                   ├── 📂Trimmomatic-0.39
+
