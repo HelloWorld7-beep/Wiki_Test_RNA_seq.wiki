@@ -3,7 +3,7 @@
 * :scroll:[Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
 
 ## User Interface Functions
-* :link:[Importing files using a link](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
+* :link:[Importing Files Using a Link](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
 
 ## Resources
 * :iphone:[On Demand](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand)
@@ -17,5 +17,5 @@
 
 ## Advanced
 * :book:Developer Documentation
-* :card_index:Versioning
+* :card_index:[Modules, Tools, and Packages](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Modules,-Tools,-and-Packages)
 * :blue_book:[Citations](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Citations)
