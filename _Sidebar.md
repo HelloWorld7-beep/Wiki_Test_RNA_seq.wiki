@@ -14,3 +14,8 @@
 ## Additional Help
 * :bulb:[Tips](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Tips)
 * :wrench:[Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Troubleshooting)
+
+## Advanced
+* Script explanation
+* Versioning
+* Citations
