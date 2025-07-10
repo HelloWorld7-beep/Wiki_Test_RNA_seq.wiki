@@ -1,10 +1,11 @@
 ### Copying inside the user interface
 * For many terminals, you can copy things in the user interface by using `shift` to highlight then `Ctrl + c`.
-* For git bash, you can highlight things by holding down `shift `then use `Ctrl + Shift + c`.
+* For **on demand's terminal**, you can hold down `Ctrl + alt` to highlight then release.
+* For **git bash**, you can highlight things by holding down `shift `then use `Ctrl + Shift + c`.
 
 ### Pasting inside the user interface
 * For many terminals, you can use `Ctrl + v` to paste.
-* For git bash, you can use `shift + insert` to paste.
+* For **git bash**, you can use `shift + insert` to paste.
 
 ### Scrolling inside the user interface
 * You can use the up and down arrow keys.
