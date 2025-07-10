@@ -40,6 +40,10 @@ The workflow works by allowing the user to utilize the interface on the frontend
 ***
 
 
+# File Structure
+
+
+***
 
 
 ### HPC_RNA_seq_interface.py
