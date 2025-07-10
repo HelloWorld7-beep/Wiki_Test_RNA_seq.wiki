@@ -6,14 +6,14 @@ The workflow works by allowing the user to utilize the interface on the frontend
 # Files
 
 ## General Files
-* [HPC_RNA_seq_interface.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#hpc_rna_seq_interfacepy)
-* [config.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#configsh)
-* [config_read.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#config_readpy)
-* [makeScripts.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#makescriptspy)
-* [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#runcommandspy)
+* [HPC_RNA_seq_interface.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#hpc_rna_seq_interfacepy)
+* [config.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#configsh)
+* [config_read.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#config_readpy)
+* [makeScripts.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#makescriptspy)
+* [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#runcommandspy)
 
 ## Step 1 Files
-* [1_quality.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#1_qualitysh)
+* [1_quality.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#1_qualitysh)
 
 ## Step 2 Files
 * 2_trimming.sh
