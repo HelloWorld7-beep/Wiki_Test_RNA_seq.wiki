@@ -13,7 +13,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 * [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#runcommandspy)
 
 ## Step 1 Files
-* 1_quality.sh
+* [1_quality.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#1_qualitysh)
 
 ## Step 2 Files
 * 2_trimming.sh
@@ -85,24 +85,27 @@ The workflow works by allowing the user to utilize the interface on the frontend
 
 **Function:** Runs quality assessment reads of the user's raw reads.
 
-**Input**:
-
-         data/workflow_label/*.fastq  : the user's raw data in fastq format
-
 **Options**:
  
-        none
+         none
+
+
+**Input**:
+
+         1. data/workflow_label/*.fastq  : the user's raw data in fastq format
 
 **Output**:
         
-        1_quality/workflow_label/*.zip  :  zip files for each read containing -
+         1. 1_quality/workflow_label/*.zip  :  zip files for each read containing -
+
                                                1. an html fastqc quality assessment 
                                                2. a text fastqc quality assessment 
                                                3. a text summary
                                                4. images
                                                5. icons
 
-        1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing 
+         2. 1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing 
+
                                                * Basic Statistics Per base sequence quality
                                                * Per sequence quality scores
                                                * Per base sequence content
