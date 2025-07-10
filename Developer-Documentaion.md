@@ -42,6 +42,44 @@ The workflow works by allowing the user to utilize the interface on the frontend
 
 # File Structure
 
+       ├── 📄 HPC_RNA_seq_interface.py
+       ├── 📁 0_setup
+       │       ├── 📄 config_read.py
+       │       ├── 📄 config.sh
+       │       ├── 📄 makeScripts.py
+       │       └── 📄 runCommands.py
+       ├── 📁 1_quality
+       │       ├── 📄 1_quality.sh
+       │       └── workflow_label
+       │           ├── 📄 *.zip
+       │           ├── 📄 *.html
+       ├── 📁 2_trimming
+       │       ├── 📄 2_trimming.sh
+       │       └── workflow_label
+       ├── 📁 3_mapping 
+       │       ├── 📄 3A_indexing.sh
+       │       ├── 📄 3B_mapping.sh
+       │       ├── 📄 3C_bam_sort.sh
+       │       └── workflow_label
+       ├── 📁 4_quantification
+       │       ├── 📄 4_quantification.sh
+       │       └── workflow_label
+       ├── 📁 5_diff_exp_analysis
+       │       ├── 📄 5_diff_exp_analysis.sh
+       │       ├── 📄 DGE_analysis.r
+       │       ├── 📄 R_setup.r
+       │       └── workflow_label
+       ├── 📁 6_enrich_analysis
+       │       ├── 📄 6_enrich_analysis.sh
+       │       ├── 📄 enrichment_analysis.r
+       │       └── workflow_label
+       ├── 📁 data
+       │       └── workflow_label
+       │           ├── 📄 reference_genome.gtf
+       │           ├── 📄 reference_genom.fa
+       │           ├── 📄 *.fastq
+       └── 📁 tools
+               ├── 📂Trimmomatic-0.39
 
 ***
 
