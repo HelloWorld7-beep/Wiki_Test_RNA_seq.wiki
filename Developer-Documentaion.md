@@ -6,11 +6,11 @@ The workflow works by allowing the user to utilize the interface on the frontend
 # Files
 
 ## General Files
-* HPC_RNA_seq_interface.py
-* config.sh
-* config_read.py
-* makeScripts.py
-* runCommands.py
+* [HPC_RNA_seq_interface.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#hpc_rna_seq_interfacepy)
+* [config.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#configsh)
+* [config_read.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#config_readpy)
+* [makeScripts.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#makescriptspy)
+* [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion/_edit#runcommandspy)
 
 ## Step 1 Files
 * 1_quality.sh
@@ -40,15 +40,76 @@ The workflow works by allowing the user to utilize the interface on the frontend
 ***
 
 
+
+
 ### HPC_RNA_seq_interface.py
 **Location:** HPC-RNA-seq
 
 **Function:** The python file that runs the console user interface. The user interface is created with Urwid.
 
+
+***
+
+
 ### config.sh
 **Location:** HPC-RNA-seq/0_setup
 
-Function: Stores the variables for the workflow.
+**Function:** Stores the variables for the workflow.
+
+
+***
 
 ### config_read.py
-Location: HPC-RNA-seq/0_setup
+**Location:** HPC-RNA-seq/0_setup
+
+**Function:** Reads in and writes out to the config file.
+
+***
+
+### makeScripts.py
+**Location:** HPC-RNA-seq/0_setup
+
+**Function:** Writes the scripts out to their appropriate directory.
+
+***
+
+### runCommands.py
+**Location:** HPC-RNA-seq/0_setup
+
+**Function:** Runs command line commands like sbatch, squeue, scancel, userinfo, mkdir, ls, and wget to assist the functionality in the interface.
+
+***
+
+### 1_quality.sh
+**Location:** HPC-RNA-seq/1_quality
+
+**Function:** Runs quality assessment reads of the user's raw reads.
+
+**Input**:
+
+         data/workflow_label/*.fastq  : the user's raw data in fastq format
+
+**Options**:
+ 
+        none
+
+**Output**:
+        
+        1_quality/workflow_label/*.zip  :  zip files for each read containing -
+                                               1. an html fastqc quality assessment 
+                                               2. a text fastqc quality assessment 
+                                               3. a text summary
+                                               4. images
+                                               5. icons
+
+        1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing 
+                                               * Basic Statistics Per base sequence quality
+                                               * Per sequence quality scores
+                                               * Per base sequence content
+                                               * Per sequence GC content
+                                               * Per base N content
+                                               * Sequence Length Distribution
+                                               * Sequence Duplication Levels
+                                               * Overrepresented sequences
+                                               * Adapter Content
+
