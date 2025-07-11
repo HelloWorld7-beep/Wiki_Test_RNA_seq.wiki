@@ -4,6 +4,7 @@
 
 ## User Interface Functions
 * :link:[Importing Files Using a Link](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
+* :briefcase:[View/Cancel Jobs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Jobs)
 
 ## Additional Resources
 * :iphone:[On Demand](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand)
