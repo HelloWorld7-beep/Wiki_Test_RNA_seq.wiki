@@ -3,7 +3,7 @@
 * :scroll:[Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
 
 ## User Interface Functions
-* :link:[Importing Files Using a Link](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
+* :link:[Importing Data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
 * :briefcase:[View/Cancel Jobs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Jobs)
 
 ## Additional Resources
