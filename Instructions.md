@@ -40,7 +40,7 @@
 
   - **b.** Type `python HPC_RNA_seq_interface.py`
 
-Congrats! This user interface will take you through all of the steps of the workflow.
+Congrats! This user interface will take you through all of the steps of the workflow. It is recommended to put the terminal to full screen when using the user interface.
 
 
 ***
