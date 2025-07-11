@@ -18,6 +18,7 @@
 * :wrench:[Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Troubleshooting)
 
 ## Advanced Documentation
+* :pencil:[Example Workflow Usage](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Example-Workflow-usage)
 * :book:[Developers Guide](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion)
 * :card_index:[Modules, Tools, and Packages](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Modules,-Tools,-and-Packages)
 * :blue_book:[Citations](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Citations)
