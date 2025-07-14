@@ -60,17 +60,17 @@ Congrats! This user interface will take you through all of the steps of the work
 We will call the page with the steps our main menu for the remainder of the instructions.
 
   - **a.** Select the Setup button
-![image](https://github.com/user-attachments/assets/f04be179-6056-4ecf-acc4-5bb19f0fabbd)
+![](https://github.com/user-attachments/assets/523b3f21-4319-4755-89f9-b72b5e8ca197)
 
   - **b.** Type in your username and a label for your workflow. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
     * Your username is in the format _x-username_. It is listed in the top right of onDemand.
     * The workflow label will be used to create new folders to keep track of your data for this run of the workflow. For example, if you are using Arabidopsis Thaliana data, then you might call your workflow label arabidopsis_thaliana.
 
-![image](https://github.com/user-attachments/assets/0df2dfd6-2584-4c93-ba4b-bbc9782426b2)
+    ![image](https://github.com/user-attachments/assets/2fd96801-ea9e-4150-8d7b-6df7bd31ec5f)
 
   - **c.** Select the Submit button. Instructions will appear at the bottom once submitted.
 
-![image](https://github.com/user-attachments/assets/cdec8caa-ce46-4ed0-a094-245cb11ec501)
+    ![image](https://github.com/user-attachments/assets/401f4e44-76f4-47f6-8de0-dc6fadc2f4a0)
 
 ***
 
