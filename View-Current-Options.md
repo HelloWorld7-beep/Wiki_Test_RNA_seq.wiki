@@ -4,4 +4,31 @@ The view current options page can be used to:
 * view the config file
 * view the data that is being used for the workflow
 
+***
+
+**1. Select View Current Options**
+
 ![](https://github.com/user-attachments/assets/c5106810-9b28-486b-81ab-1c08e4e321cb)
+
+
+
+***
+
+**2a. Select View Options for options listed by step**
+
+![image](https://github.com/user-attachments/assets/830ec12b-7461-4486-9ed5-8b46fc923d75)
+
+***
+
+**2b. Select View Config File to view the config file**
+
+![image](https://github.com/user-attachments/assets/9234a64d-f4f4-45f5-853e-f45e3dfceb5e)
+
+
+***
+
+
+**2c. Select View Current Data to view what raw data is being used as input**
+
+![image](https://github.com/user-attachments/assets/4923e21c-555b-4a83-9b2f-32173c73a5b9)
+
