@@ -3,7 +3,7 @@
 
 **1. Select the Import data button**
 
-![image](https://github.com/user-attachments/assets/fd5c8875-ab38-4dd7-9458-71f72c825a0e)
+![image](https://github.com/user-attachments/assets/b18c0d70-8f1e-4dbe-ab82-cd760958a8c6)
 
 ![image](https://github.com/user-attachments/assets/f7169304-6546-4ebd-a91a-293446cde692)
 
