@@ -122,23 +122,29 @@ The following shows how a user can run the steps. Some steps allow you to edit o
 
   - **a.** Select Step 1
 
-![image](https://github.com/user-attachments/assets/46c99c54-657a-4885-9109-8aec43c109cc)
+  ![image](https://github.com/user-attachments/assets/c92d0ec5-72b1-45b0-bc02-9914c0c1eb53)
 
   - **b.** Select the Run button. This sent a job to Anvil's job queue.
 
-![image](https://github.com/user-attachments/assets/400aeb40-e4d9-44b8-baf3-4e6f7380193a)
+  ![image](https://github.com/user-attachments/assets/6844f1f0-d420-4431-9c4a-c13b996dd3b8)
 
-![image](https://github.com/user-attachments/assets/7e0963f5-3526-40f5-b697-550a007ff17b)
+  ![image](https://github.com/user-attachments/assets/045ecef5-2f04-492d-aecb-3bcec08e573f)
+
+  - **c.** Select the View/Cancel jobs button and view your job.
+  
+  ![image](https://github.com/user-attachments/assets/8bbcceda-c55e-43d8-86c2-c6a27b71fb05)
+  ![image](https://github.com/user-attachments/assets/a9184e91-d4ee-45a2-b915-da1eda4af351)
+
 
 ***
 
-### 5. Checking a step's job status
+### 5. Checking a job's status from the main menu
 
   - **a.** Go to the main menu
 
   - **b.** Select the View/Cancel jobs button
 
-![image](https://github.com/user-attachments/assets/91879f16-9278-4970-8e36-08d32c8bab87)
+  ![image](https://github.com/user-attachments/assets/4ce0532f-50a0-462f-a9c7-1fcc3fa974ab)
 
   - **c.** View the job
 
