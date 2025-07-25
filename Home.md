@@ -12,7 +12,7 @@ A user can clone the repo and run the HPC RNA-Seq user interface to:
 The first half of the workflow determines the sequence of bases and quantity of RNA molecules in a sample at a given time. The second half uses this information to determine:
 1. The number of reads associated with a gene (**Quantifying Gene Expression**)
 2. The difference in gene expression between groups (**Differential Expression Analysis**)
-3. If genes are overrepresented compared to what’s expected (**Gene enrichment analysis**)
+3. If genes are overrepresented compared to what’s expected (**Gene Enrichment Analysis**)
 
 
 ## Steps
