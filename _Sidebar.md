@@ -1,7 +1,7 @@
 ## Getting Started
 * 🏠︎ [Workflow Introduction](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki)
 * ☰ [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
-* :pencil:[Example Workflow Usage](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Example-Workflow-usage)
+* ✎[Example Workflow Usage](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Example-Workflow-usage)
 
 ## User Interface Functions
 * :link:[Import Data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
