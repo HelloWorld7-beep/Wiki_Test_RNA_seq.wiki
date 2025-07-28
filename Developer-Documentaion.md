@@ -11,6 +11,8 @@ The workflow works by allowing the user to utilize the interface on the frontend
 * [config_read.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#config_readpy)
 * [makeScripts.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#makescriptspy)
 * [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#runcommandspy)
+* Buildfile
+* bioconductor.sif
 
 ## Step 1 Files
 * [1_quality.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#1_qualitysh)
@@ -29,8 +31,6 @@ The workflow works by allowing the user to utilize the interface on the frontend
 ## Step 5 Files
 * 5_diff_exp_analysis.sh  
 * DGE_analysis.r  
-* R_setup.r
-* .RNAseq-Rprofile
 
 ## Step 6 Files
 * 6_enrich_analysis.sh 
