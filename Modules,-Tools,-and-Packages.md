@@ -9,7 +9,6 @@ Below are the modules, tools, and packages used in the workflow along with their
 * samtools/1.17
 * subread/2.1.1
 * parallel/20200822
-* r-bioconductor/3.20-R-4.4.3
 
 ## Python
 * python/3.12
