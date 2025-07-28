@@ -16,6 +16,7 @@ Below are the modules, tools, and packages used in the workflow along with their
 * urwid/3.0.2
 
 ## R
+* bioconductor/3.20
 * r/4.4.3
 * DESeq2
 * ggplot2
@@ -27,4 +28,4 @@ Below are the modules, tools, and packages used in the workflow along with their
 * org.At.tair.db
 * tidyverse
 
-Updated 07-09-2025
+Updated 07-28-2025
