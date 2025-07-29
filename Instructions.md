@@ -1,6 +1,12 @@
 # Table of Contents
 * [Getting Started](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#getting-started)
 * [Using the Console User Interface](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#using-the-console-user-interface)
+  * 1. Start the workflow
+  * 2. Setup the workflow
+  * 3. Import data
+  * 4. Edit options and run a job
+  * 5. View job
+  * 6. Retrieve the Output
 * [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions/_edit#retrieving-your-output)
 
 # Getting Started
