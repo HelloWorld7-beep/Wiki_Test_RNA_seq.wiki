@@ -7,7 +7,7 @@
   * 4. Edit options and run a job
   * 5. View job
   * 6. Retrieve the Output
-* [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions/_edit#retrieving-your-output)
+* [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#retrieving-your-output)
 
 # Getting Started
 
