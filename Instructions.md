@@ -164,12 +164,14 @@ The job status page is static, so it must be manually updated by pressing the Up
 
 ![image](https://github.com/user-attachments/assets/5f74c6e8-4f7e-4884-8998-8a2268568d52)
 
-From here, you can follow the same process for each step. It is important to note that as of now, each step relies on the previous step, so you must wait until one step is finished to run the next one.
+From here, you can follow the same process for each step. It is important to note that as of now, each step relies on the previous step, so you must wait until one step is finished in the job queue to run the next one.
 
 
 ***
 
 # Retrieving your output
+If your job was successful, you will get output in the designated directory, otherwise check the view options page and error/output logs to make sure your chosen options are correct and that no errors occurred during the job.
+
 There are multiple ways to get the output of each step. The first thing to note is the basic file structure of the workflow:
 
               ├── HPC_RNA_seq_interface.py
