@@ -7,7 +7,7 @@
 * :link:[Import Data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
 * ✓ [View/Cancel Jobs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Jobs)
 * 🌣 [View Current Options](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/View-Current-Options)
-* ⚑ [View Error / Output Logs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Viewing-Output-and-Error-Logs)
+* ⚑ [View Error/Output Logs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Viewing-Output-and-Error-Logs)
 
 ## Help Resources
 * 𖦹 [On Demand](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand)
