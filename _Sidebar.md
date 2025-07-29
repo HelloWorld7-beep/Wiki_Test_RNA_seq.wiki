@@ -4,7 +4,7 @@
 * ✎ [Example Workflow Usage](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Example-Workflow-usage)
 
 ## User Interface Functions
-* 🗁[Import Data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
+* 🗀 [Import Data](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-data-using-a-link)
 * ✓ [View/Cancel Jobs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Jobs)
 * 🌣 [View Current Options](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/View-Current-Options)
 * ⚑ [View Error/Output Logs](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Viewing-Output-and-Error-Logs)
