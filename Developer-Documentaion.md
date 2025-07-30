@@ -209,5 +209,16 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Location:** |HPC-RNA-seq/6_enrich_analysis|
 |**Function:** |Performs Functional Enrichment Analysis |
 |**Options**:  |none|
-|**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] |
-|**Output**:   |[1] refer to DGE_analysis.r
+|**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] enrichment_analysis.r : the r script performing the functional enrichment analysis|
+|**Output**:   |[1] refer to enrichment_analysis.r
+
+### enrichment_analysis.r
+
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/6_enrich_analysis|
+|**Function:** |Performs Functional Enrichment Analysis through Over-representation analysis |
+|**Options**:  |biomart_database: the database that stores the genome information for the user's species<br /><br />biomart_host: the website that hosts the biomart databse<br /><br />biomart_dataset: the desired dataset in the biomart database|
+|**Input**:    |[1] 4_quantification/matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4<br /><br />[2] 5_diff_enrich_analysis/Up_Comparison_strict.csv
+|**Output**:   |[1] diff_genes_up.tsv<br /><br />[2] go_results_up.csv<br /><br />[3] ORA_bar_plot.png<br /><br />[4] ORA_dot_plot.png<br /><br /> [5]ORA_emap_plot.png
+
