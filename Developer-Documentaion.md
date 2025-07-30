@@ -150,15 +150,25 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Function:** |Indexes the user's reference genome.|
 |**Options**:  |none|
 |**Input**:    |data/workflow_label/*.fa  : the user's reference genome in fa format|
-|**Output**:   |[1] genome.#.ht2 :  index files of the user's reference genome |
+|**Output**:   |[1] 3_mapping/genome.#.ht2 :  index files of the user's reference genome |
 
 ### 3B_mapping.sh
 
 |   |   |
 |---|---|
 |**Location:** |HPC-RNA-seq/3_mapping|
-|**Function:** |Indexes the user's reference genome.|
+|**Function:** |Map the user's trimmed paired reads to the indexed reference genome.|
 |**Options**:  |none|
-|**Input**:    |[1] 2_trimming/*_P_*.fastq  : the user's trimmed paired reads|
-|**Output**:   |[1] genome.#.ht2 :  index files of the user's reference genome |
+|**Input**:    |[1] 2_trimming/*_P_*.fastq  : the user's trimmed paired reads<br /><br />[2] genome.#.ht2 :  index files of the user's reference genome |
+|**Output**:   |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
+
+### 3C_bam_sort.sh
+
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/3_mapping|
+|**Function:** |Convert the sam files from 3B into sorted bam files.|
+|**Options**:  |none|
+|**Input**:    |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
+|**Output**:   |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files |
 
