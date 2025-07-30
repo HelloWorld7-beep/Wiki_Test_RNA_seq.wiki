@@ -18,6 +18,6 @@
 * ⚠︎ [Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Troubleshooting)
 
 ## Advanced Documentation
-* 🛈 [Developers Guide](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion)
+* 🛈 [Developers Guide](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developers-Guide)
 * ⊞ [Modules, Tools, and Packages](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Modules,-Tools,-and-Packages)
 * 🗐 [Citations](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Citations)
