@@ -137,26 +137,12 @@ The following shows how a user can run the steps. Some steps allow you to edit o
   ![image](https://github.com/user-attachments/assets/045ecef5-2f04-492d-aecb-3bcec08e573f)
 
   - **c.** Select the View/Cancel jobs button and view your job.
+
+The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job, the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
   
   ![image](https://github.com/user-attachments/assets/8bbcceda-c55e-43d8-86c2-c6a27b71fb05)
   ![image](https://github.com/user-attachments/assets/a9184e91-d4ee-45a2-b915-da1eda4af351)
 
-
-***
-
-### 5. Checking a job's status from the main menu
-
-  - **a.** Go to the main menu
-
-  - **b.** Select the View/Cancel jobs button
-
-  ![image](https://github.com/user-attachments/assets/4ce0532f-50a0-462f-a9c7-1fcc3fa974ab)
-
-  - **c.** View the job
-
-The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job, the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
-
-![image](https://github.com/user-attachments/assets/47639358-c93b-4a79-b2ca-0a7370327175)
 
   - **d.** Update the job status page
 
