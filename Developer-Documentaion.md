@@ -91,9 +91,21 @@ The workflow works by allowing the user to utilize the interface on the frontend
 
 **Function:** The python file that runs the console user interface. The user interface is created with Urwid.
 
+***
+
+### Buildfile
+**Location:** HPC-RNA-seq
+
+**Function:** Builds a container image that contains the R tools necessary for Steps 5 and 6.
 
 ***
 
+### bioconductor.sif
+**Location:** HPC-RNA-seq
+
+**Function:** A container image containing the R tools necessary for Steps 5 and 6. If the scripts for 5 or 6 cannot find the container image, they will build the image first.
+
+***
 
 ### config.sh
 **Location:** HPC-RNA-seq/0_setup
