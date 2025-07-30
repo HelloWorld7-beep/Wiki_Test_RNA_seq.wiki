@@ -15,7 +15,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 * bioconductor.sif
 
 ## Step 1 Files
-* [1_quality.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#1_qualitysh)
+* 1_quality.sh
 
 ## Step 2 Files
 * 2_trimming.sh
@@ -123,38 +123,42 @@ The workflow works by allowing the user to utilize the interface on the frontend
 ***
 
 ### 1_quality.sh
-**Location:** HPC-RNA-seq/1_quality
 
-**Function:** Runs quality assessment reads of the user's raw reads.
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/1_quality|
+|**Function:** |Runs a quality assessment of the user's raw reads.|
+|**Options**:  |none|
+|**Input**:    |data/workflow_label/*.fastq  : the user's raw data in fastq format|
+|**Output**:   |[1] 1_quality/workflow_label/*.zip  :  zip files for each read containing -<br /><br />1. an html fastqc quality assessment<br />2. a text fastqc quality assessment<br /> 3. a text summary<br />4. images<br />5. icons<br /><br />[2] 1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing<br /><br />* Basic Statistics Per base sequence quality<br />* Per sequence quality scores<br />* Per base sequence content<br />* Per sequence GC content<br />* Per base N content<br />* Sequence Length Distribution<br />* Sequence Duplication Levels<br />* Overrepresented sequences<br />* Adapter Content
 
-**Options**:
- 
-         none
+### 2_trimming.sh
 
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/2_trimming|
+|**Function:** |Trims the user's raw reads.|
+|**Options**:  |none|
+|**Input**:    |data/workflow_label/*.fastq  : the user's raw data in fastq format|
+|**Output**:   |[1] 2_trimming/workflow_label/*_P_1.fastq  :  forward paired filtered reads<br /><br />[2] 2_trimming/workflow_label/*_U_1.fastq  :  forward unpaired filtered reads<br /><br />[3] 2_trimming/workflow_label/*_P_2.fastq  :  reverse paired filtered reads<br /><br />[4] 2_trimming/workflow_label/*_U_2.fastq  :  reverse unpaired filtered reads
 
-**Input**:
+### 3A_indexing.sh
 
-         1. data/workflow_label/*.fastq  : the user's raw data in fastq format
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/3_mapping|
+|**Function:** |Indexes the user's reference genome.|
+|**Options**:  |none|
+|**Input**:    |data/workflow_label/*.fa  : the user's reference genome in fa format|
+|**Output**:   |[1] genome.#.ht2 :  index files of the user's reference genome |
 
-**Output**:
-        
-         1. 1_quality/workflow_label/*.zip  :  zip files for each read containing -
+### 3B_mapping.sh
 
-                                               1. an html fastqc quality assessment 
-                                               2. a text fastqc quality assessment 
-                                               3. a text summary
-                                               4. images
-                                               5. icons
-
-         2. 1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing 
-
-                                               * Basic Statistics Per base sequence quality
-                                               * Per sequence quality scores
-                                               * Per base sequence content
-                                               * Per sequence GC content
-                                               * Per base N content
-                                               * Sequence Length Distribution
-                                               * Sequence Duplication Levels
-                                               * Overrepresented sequences
-                                               * Adapter Content
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/3_mapping|
+|**Function:** |Indexes the user's reference genome.|
+|**Options**:  |none|
+|**Input**:    |[1] 2_trimming/*_P_*.fastq  : the user's trimmed paired reads|
+|**Output**:   |[1] genome.#.ht2 :  index files of the user's reference genome |
 
