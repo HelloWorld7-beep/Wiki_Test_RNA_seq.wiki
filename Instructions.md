@@ -84,7 +84,7 @@ We will call the page with the steps our main menu for the remainder of the inst
   - **a.** Place your raw data files (fastq files) in the data workflow folder inside the data folder. You have multiple options:
     * Use On demand 
 
-      The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing- and-Exporting-files-with-OnDemand).
+      The steps are provided below or for more detailed instructions, you can go [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Importing-and-Exporting-files-with-OnDemand).
 
                  1. Select Files at the top from the On demand dashboard.
                  2. Select the directory that you put the workflow in. If you followed the previous instructions, this will be the Project directory.
