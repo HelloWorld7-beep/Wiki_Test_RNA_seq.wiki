@@ -31,10 +31,12 @@ The workflow works by allowing the user to utilize the interface on the frontend
 ## Step 5 Files
 * 5_diff_exp_analysis.sh  
 * DGE_analysis.r  
+* DGE_analysis.Rmd
 
 ## Step 6 Files
 * 6_enrich_analysis.sh 
 * enrichment_analysis.r
+* enrichment_analysis.Rmd
 
 
 ***
