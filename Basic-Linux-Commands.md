@@ -11,7 +11,7 @@ Command | Function
 **mkdir** directoryPath | make directory
 **mkdir** -p ../directory/subdirectory | make more than one directory or subdirectories
 **ls** | lists the items in the current directory 
-**ls** directoryPath | lists the items in the specified directory -FR : list all nested subdirectories within a directory-a : show all files including hidden files-l : list information about a file
+**ls** directoryPath | lists the items in the specified directory <br />-FR : list all nested subdirectories within a directory<br />-a : show all files including hidden files<br />-l : list information about a file
 **nano** fileName | text edit a file or make a new file if file doesn’t exist Ctrl+o : write out Ctrl+s : save Ctrl+x : exit
 **rm** fileName|remove file
 **rm** -r directoryPath |  remove a directory (must use -r recursive option)
