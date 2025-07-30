@@ -128,6 +128,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/1_quality|
 |**Function:** |Runs a quality assessment of the user's raw reads.|
+|**Tools:**|FastQC|
 |**Options**:  |none|
 |**Input**:    |data/workflow_label/*.fastq  : the user's raw data in fastq format|
 |**Output**:   |[1] 1_quality/workflow_label/*.zip  :  zip files for each read containing -<br /><br />1. an html fastqc quality assessment<br />2. a text fastqc quality assessment<br /> 3. a text summary<br />4. images<br />5. icons<br /><br />[2] 1_quality/workflow_label/*.html :  html files for each read containing a fastqc quality assessment containing<br /><br />* Basic Statistics Per base sequence quality<br />* Per sequence quality scores<br />* Per base sequence content<br />* Per sequence GC content<br />* Per base N content<br />* Sequence Length Distribution<br />* Sequence Duplication Levels<br />* Overrepresented sequences<br />* Adapter Content
@@ -138,6 +139,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/2_trimming|
 |**Function:** |Trims the user's raw reads.|
+|**Tools:**|Trimmomatic|
 |**Options**:  |min_trim_len: the minimum trimming length |
 |**Input**:    |data/workflow_label/*.fastq  : the user's raw data in fastq format|
 |**Output**:   |[1] 2_trimming/workflow_label/*_P_1.fastq  :  forward paired filtered reads<br /><br />[2] 2_trimming/workflow_label/*_U_1.fastq  :  forward unpaired filtered reads<br /><br />[3] 2_trimming/workflow_label/*_P_2.fastq  :  reverse paired filtered reads<br /><br />[4] 2_trimming/workflow_label/*_U_2.fastq  :  reverse unpaired filtered reads
@@ -148,6 +150,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/3_mapping|
 |**Function:** |Indexes the user's reference genome.|
+|**Tools:**|Hisat2|
 |**Options**:  |none|
 |**Input**:    |data/workflow_label/*.fa  : the user's reference genome in fa format|
 |**Output**:   |[1] 3_mapping/genome.#.ht2 :  index files of the user's reference genome |
@@ -158,6 +161,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/3_mapping|
 |**Function:** |Map the user's trimmed paired reads to the indexed reference genome.|
+|**Tools:**|Hisat2|
 |**Options**:  |none|
 |**Input**:    |[1] 2_trimming/*_P_*.fastq  : the user's trimmed paired reads<br /><br />[2] genome.#.ht2 :  index files of the user's reference genome |
 |**Output**:   |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
@@ -168,6 +172,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/3_mapping|
 |**Function:** |Convert the sam files from 3B into sorted bam files.|
+|**Tools:**|Samtools|
 |**Options**:  |none|
 |**Input**:    |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
 |**Output**:   |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files |
@@ -178,6 +183,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/4_quantification|
 |**Function:** |Quantify the mapped reads.|
+|**Tools:**|FeatureCounts|
 |**Options**:  |none|
 |**Input**:    |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files <br /><br />[2] data/workflow_label/*.gtf : the user's annotation file in gtf format|
 |**Output**:   |[1] 4_quanitification/*.txt : text files containing the quantification of the mapped reads from featureCounts <br /><br />[2] 4_quantification/*_clean.txt : contains just the counts from the featureCounts files <br /><br />[3] 4_quantification/genes.txt : contains just the gene ids<br /><br />[4] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files
@@ -188,6 +194,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
 |**Function:** |Performs Differential Gene Analysis using the gene count matrix|
+|**Tools:**|-|
 |**Options**:  |none|
 |**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] DGE_analysis.r : the r script performing the DGE analysis|
 |**Output**:   |[1] refer to DGE_analysis.r |
@@ -198,6 +205,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
 |**Function:** |Performs Differential Gene Analysis using the gene count matrix|
+|**Tools:**|bioconductor/20, |
 |**Options**:  |groups: the treatment groups of the user's data, ex: TreatmentA, TreatmentB, Control<br /><br /> data_labels: unique labels for each bam file, ex: TreatmentA_1, TreatmentA_2, TreatmentB_1, TreatmentB_2, Control_1, Control_2<br /><br /> data_description: labels to assign each file to a group, ex : TreatmentA, TreatmentA, TreatmentB, TreatmentB, Control, Control<br /><br />filt_reads: the minimum threshold for filtering reads for DESeq<br /><br />comparison_of_interest: the treatment groups being compared in the analysis, ex: TreatmentA vs. Control<br /><br />ev_plot: indicates if an Enhanced Volcano plot should be created<br /><br />ma_plot: indicates if an MA plot should be created<br /><br /> heatmap: indicates if a heatmap should be created
 |**Input**:    |[1] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4 |
 |**Output**:   |[1] DEG_Comparison_strict.csv<br /><br />[2] Down_Comparison_strict.csv<br /><br />[3] Up_Comparison_strict.csv<br /><br /> [4] DGE_summary.txt<br /><br />[5] Comparison.txt<br /><br />[6] PCA_plot.png <br /><br /> [7] EnhancedVolcano_plot.png <br /><br /> [8] MA_plot (pdf, png) <br /><br /> [9] Heatmap (pdf, png)
