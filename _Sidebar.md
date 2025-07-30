@@ -1,5 +1,6 @@
 ## Getting Started
 * 🏠︎ [Workflow Introduction](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki)
+* 🗲 [Quick Start Guide](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Quick-Start-Guide)
 * ☰ [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions)
 * ✎ [Example Workflow Usage](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Example-Workflow-usage)
 
