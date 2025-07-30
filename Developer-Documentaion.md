@@ -138,7 +138,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/2_trimming|
 |**Function:** |Trims the user's raw reads.|
-|**Options**:  |none|
+|**Options**:  |min_trim_len: the minimum trimming length |
 |**Input**:    |data/workflow_label/*.fastq  : the user's raw data in fastq format|
 |**Output**:   |[1] 2_trimming/workflow_label/*_P_1.fastq  :  forward paired filtered reads<br /><br />[2] 2_trimming/workflow_label/*_U_1.fastq  :  forward unpaired filtered reads<br /><br />[3] 2_trimming/workflow_label/*_P_2.fastq  :  reverse paired filtered reads<br /><br />[4] 2_trimming/workflow_label/*_U_2.fastq  :  reverse unpaired filtered reads
 
@@ -171,4 +171,14 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Options**:  |none|
 |**Input**:    |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
 |**Output**:   |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files |
+
+### 4_quanitification.sh
+
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/4_quantification|
+|**Function:** |Quantify the mapped reads.|
+|**Options**:  |none|
+|**Input**:    |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files <br /><br />[2] data/workflow_label/*.gtf : the user's annotation file in gtf format|
+|**Output**:   |[1] 4_quanitification/*.txt : text files containing the quantification of the mapped reads from featureCounts <br /><br />[2] 4_quantification/*_clean.txt : contains just the counts from the featureCounts files <br /><br />[3] 4_quantification/genes.txt : contains just the gene ids<br /><br />[4] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files
 
