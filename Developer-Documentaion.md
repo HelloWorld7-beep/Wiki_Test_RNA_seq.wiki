@@ -198,7 +198,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
 |**Function:** |Performs Differential Gene Analysis using the gene count matrix|
-|**Options**:  |none|
+|**Options**:  |groups: the treatment groups of the user's data, ex: TreatmentA, TreatmentB, Control<br /><br /> data_labels: unique labels for each bam file, ex: TreatmentA_1, TreatmentA_2, TreatmentB_1, TreatmentB_2, Control_1, Control_2<br /><br /> data_description: labels to assign each file to a group, ex : TreatmentA, TreatmentA, TreatmentB, TreatmentB, Control, Control<br /><br />filt_reads: the minimum threshold for filtering reads for DESeq<br /><br />comparison_of_interest: the treatment groups being compared in the analysis, ex: TreatmentA vs. Control<br /><br />ev_plot: indicates if an Enhanced Volcano plot should be created<br /><br />ma_plot: indicates if an MA plot should be created<br /><br /> heatmap: indicates if a heatmap should be created
 |**Input**:    |[1] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4 |
 |**Output**:   |[1] DEG_Comparison_strict.csv<br /><br />[2] Down_Comparison_strict.csv<br /><br />[3] Up_Comparison_strict.csv<br /><br /> [4] DGE_summary.txt<br /><br />[5] Comparison.txt<br /><br />[6] PCA_plot.png <br /><br /> [7] EnhancedVolcano_plot.png <br /><br /> [8] MA_plot (pdf, png) <br /><br /> [9] Heatmap (pdf, png)
 
