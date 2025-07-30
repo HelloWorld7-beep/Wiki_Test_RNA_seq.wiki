@@ -6,11 +6,11 @@ The workflow works by allowing the user to utilize the interface on the frontend
 # Files
 
 ## General Files
-* [HPC_RNA_seq_interface.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#hpc_rna_seq_interfacepy)
-* [config.sh](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#configsh)
-* [config_read.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#config_readpy)
-* [makeScripts.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#makescriptspy)
-* [runCommands.py](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Developer-Documentaion#runcommandspy)
+* HPC_RNA_seq_interface.py
+* config.sh
+* config_read.py
+* makeScripts.py
+* runCommands.py
 * Buildfile
 * bioconductor.sif
 
