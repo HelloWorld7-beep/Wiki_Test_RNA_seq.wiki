@@ -205,7 +205,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
 |**Function:** |Performs Differential Gene Analysis using the gene count matrix|
-|**Tools:**|bioconductor/20, |
+|**Tools:**|bioconductor/3.20, DESeq2, ggplot2, EnhancedVolcano, pheatmap |
 |**Options**:  |groups: the treatment groups of the user's data, ex: TreatmentA, TreatmentB, Control<br /><br /> data_labels: unique labels for each bam file, ex: TreatmentA_1, TreatmentA_2, TreatmentB_1, TreatmentB_2, Control_1, Control_2<br /><br /> data_description: labels to assign each file to a group, ex : TreatmentA, TreatmentA, TreatmentB, TreatmentB, Control, Control<br /><br />filt_reads: the minimum threshold for filtering reads for DESeq<br /><br />comparison_of_interest: the treatment groups being compared in the analysis, ex: TreatmentA vs. Control<br /><br />ev_plot: indicates if an Enhanced Volcano plot should be created<br /><br />ma_plot: indicates if an MA plot should be created<br /><br /> heatmap: indicates if a heatmap should be created
 |**Input**:    |[1] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4 |
 |**Output**:   |[1] DEG_Comparison_strict.csv<br /><br />[2] Down_Comparison_strict.csv<br /><br />[3] Up_Comparison_strict.csv<br /><br /> [4] DGE_summary.txt<br /><br />[5] Comparison.txt<br /><br />[6] PCA_plot.png <br /><br /> [7] EnhancedVolcano_plot.png <br /><br /> [8] MA_plot (pdf, png) <br /><br /> [9] Heatmap (pdf, png)
@@ -216,6 +216,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/6_enrich_analysis|
 |**Function:** |Performs Functional Enrichment Analysis |
+|**Tools:**| -|
 |**Options**:  |none|
 |**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] enrichment_analysis.r : the r script performing the functional enrichment analysis|
 |**Output**:   |[1] refer to enrichment_analysis.r
@@ -226,6 +227,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |---|---|
 |**Location:** |HPC-RNA-seq/6_enrich_analysis|
 |**Function:** |Performs Functional Enrichment Analysis through Over-representation analysis |
+|**Tools:**|bioconductor/3.20, org.At.tair.db, enrichplot, clusterProfiler, biomaRt, tidyverse |
 |**Options**:  |biomart_database: the database that stores the genome information for the user's species<br /><br />biomart_host: the website that hosts the biomart databse<br /><br />biomart_dataset: the desired dataset in the biomart database|
 |**Input**:    |[1] 4_quantification/matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4<br /><br />[2] 5_diff_enrich_analysis/Up_Comparison_strict.csv
 |**Output**:   |[1] diff_genes_up.tsv<br /><br />[2] go_results_up.csv<br /><br />[3] ORA_bar_plot.png<br /><br />[4] ORA_dot_plot.png<br /><br /> [5]ORA_emap_plot.png
