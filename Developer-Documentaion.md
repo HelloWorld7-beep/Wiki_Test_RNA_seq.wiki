@@ -202,4 +202,12 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Input**:    |[1] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4 |
 |**Output**:   |[1] DEG_Comparison_strict.csv<br /><br />[2] Down_Comparison_strict.csv<br /><br />[3] Up_Comparison_strict.csv<br /><br /> [4] DGE_summary.txt<br /><br />[5] Comparison.txt<br /><br />[6] PCA_plot.png <br /><br /> [7] EnhancedVolcano_plot.png <br /><br /> [8] MA_plot (pdf, png) <br /><br /> [9] Heatmap (pdf, png)
 
+### 6_enrich_analysis.sh
 
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/6_enrich_analysis|
+|**Function:** |Performs Functional Enrichment Analysis |
+|**Options**:  |none|
+|**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] |
+|**Output**:   |[1] refer to DGE_analysis.r
