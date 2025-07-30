@@ -172,7 +172,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Input**:    |[1] 3_mapping/*.sam : files to store the sequence alignment data for each read pair |
 |**Output**:   |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files |
 
-### 4_quanitification.sh
+### 4_quantification.sh
 
 |   |   |
 |---|---|
@@ -181,4 +181,25 @@ The workflow works by allowing the user to utilize the interface on the frontend
 |**Options**:  |none|
 |**Input**:    |[1] 3_mapping/*sorted.bam : sorted bam files created from the sam files <br /><br />[2] data/workflow_label/*.gtf : the user's annotation file in gtf format|
 |**Output**:   |[1] 4_quanitification/*.txt : text files containing the quantification of the mapped reads from featureCounts <br /><br />[2] 4_quantification/*_clean.txt : contains just the counts from the featureCounts files <br /><br />[3] 4_quantification/genes.txt : contains just the gene ids<br /><br />[4] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files
+
+### 5_diff_exp_analysis.sh
+
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
+|**Function:** |Performs Differential Gene Analysis using the gene count matrix|
+|**Options**:  |none|
+|**Input**:    |[1] bioconductor.sif : a container image file containing the r tools necessary for steps 5 and 6 <br /><br />[2] DGE_analysis.r : the r script performing the DGE analysis|
+|**Output**:   |[1] refer to DGE_analysis.r |
+
+### DGE_analysis.r
+
+|   |   |
+|---|---|
+|**Location:** |HPC-RNA-seq/5_diff_exp_analysis|
+|**Function:** |Performs Differential Gene Analysis using the gene count matrix|
+|**Options**:  |none|
+|**Input**:    |[1] matrix_workflow_label: the gene count matrix created from the genes.txt and *_clean.txt files in step 4 |
+|**Output**:   |[1] DEG_Comparison_strict.csv<br /><br />[2] Down_Comparison_strict.csv<br /><br />[3] Up_Comparison_strict.csv<br /><br /> [4] DGE_summary.txt<br /><br />[5] Comparison.txt<br /><br />[6] PCA_plot.png <br /><br /> [7] EnhancedVolcano_plot.png <br /><br /> [8] MA_plot (pdf, png) <br /><br /> [9] Heatmap (pdf, png)
+
 
