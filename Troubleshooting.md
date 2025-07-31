@@ -15,6 +15,7 @@ Errors that occur when trying to run a job.
 | Error | Solution |
 | --- | --- |
 |sbatch: error: Batch job submission failed: Invalid qos specification| Check to make sure there is a valid allocation id.|
+|sbatch: error: Batch job submission failed: Invalid account or account/partition combination specified | Check to make sure there is a valid allocation id.|
 
 ***
 
