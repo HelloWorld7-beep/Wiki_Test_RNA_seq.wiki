@@ -16,6 +16,9 @@ Every page has an exit button, but there are alternatives as well.
 * Type `q` or `Q`
 * To force exit, such as if the interface disconnects, use `Ctrl + c`.
 
+### Navigating to a folder in Open OnDemand
+* If you go into a folder on Open OnDemand and press `>_open in terminal`, you can get to the folder you want in the terminal without using `cd` in the terminal.
+
 ### Customizing the interface
 * If you are using on demand's terminal to run the interface, changing the theme will also alter the interface.
 
