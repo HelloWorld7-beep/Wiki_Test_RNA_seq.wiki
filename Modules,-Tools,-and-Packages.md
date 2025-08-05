@@ -3,7 +3,7 @@ Below are the modules, tools, and packages used in the workflow along with their
 ## Modules
 * biocontainers/default
 * conda/2025.02
-* fastqc/0.12.1
+* fastqc/0.12.1, link to container: https://biocontainers.pro/tools/fastqc
 * trimmomatic/0.39
 * hisat2/2.2.1
 * samtools/1.17
