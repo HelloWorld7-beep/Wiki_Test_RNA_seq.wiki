@@ -9,7 +9,7 @@
   * 6. Retrieve the Output
 * [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Instructions#retrieving-your-output)
 
-# Getting Started
+# ⭐ Getting Started
 
 ***
 
@@ -53,7 +53,7 @@ Congrats! This user interface will take you through all of the steps of the work
 ***
 
 
-# Using the Console User Interface
+# ⭐ Using the Console User Interface
 
 ### 1. Starting the workflow
   - **a.** Select the Start button
@@ -155,7 +155,7 @@ From here, you can follow the same process for each step. It is important to not
 
 ***
 
-# Retrieving your output
+# ⭐ Retrieving your output
 If your job was successful, you will get output in the designated directory, otherwise check the view options page and error/output logs to make sure your chosen options are correct and that no errors occurred during the job.
 
 There are multiple ways to get the output of each step. The first thing to note is the basic file structure of the workflow:
