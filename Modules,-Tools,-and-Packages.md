@@ -5,7 +5,7 @@ Below are the modules, tools, and packages used in the workflow along with their
 * conda/2025.02
 * fastqc/0.12.1, link to container: https://biocontainers.pro/tools/fastqc
 * trimmomatic/0.39, link to container: https://biocontainers.pro/tools/trimmomatic
-* hisat2/2.2.1
+* hisat2/2.2.1, link to container: https://biocontainers.pro/tools/hisat2
 * samtools/1.17
 * subread/2.1.1, link to container: https://biocontainers.pro/tools/subread
 * parallel/20200822
