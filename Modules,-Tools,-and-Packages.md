@@ -7,7 +7,7 @@ Below are the modules, tools, and packages used in the workflow along with their
 * trimmomatic/0.39, link to container: https://biocontainers.pro/tools/trimmomatic
 * hisat2/2.2.1
 * samtools/1.17
-* subread/2.1.1
+* subread/2.1.1, link to container: https://biocontainers.pro/tools/subread
 * parallel/20200822
 
 ## Python
