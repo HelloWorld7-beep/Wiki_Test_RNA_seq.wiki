@@ -16,13 +16,13 @@ The view current options page can be used to:
 
 **2a. Select View Options for options listed by step**
 
-![image](https://github.com/user-attachments/assets/830ec12b-7461-4486-9ed5-8b46fc923d75)
+![image](https://github.com/user-attachments/assets/97628fa1-18e6-441f-8d98-c0b461c49e05)
 
 ***
 
 **2b. Select View Config File to view the config file**
 
-![image](https://github.com/user-attachments/assets/9234a64d-f4f4-45f5-853e-f45e3dfceb5e)
+![image](https://github.com/user-attachments/assets/53294976-3143-41cc-9b80-96db79a51c33)
 
 
 ***
