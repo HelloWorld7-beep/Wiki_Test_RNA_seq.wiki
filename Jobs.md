@@ -20,27 +20,33 @@ Jobs contain info on:
 
   - **b.** Select the View/Cancel jobs button
 
-  ![image](https://github.com/user-attachments/assets/4ce0532f-50a0-462f-a9c7-1fcc3fa974ab)
+  ![image](https://github.com/user-attachments/assets/9491aa10-9b48-42c8-8907-f05f24c955a2)
 
   - **c.** View the job
 
 The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job, the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
 
-![image](https://github.com/user-attachments/assets/47639358-c93b-4a79-b2ca-0a7370327175)
+![image](https://github.com/user-attachments/assets/097424dd-539b-47fc-b742-5e6cba094297)
 
   - **d.** Update the job status page
 
-The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. For more information about jobs, go [here].
+The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. 
 
-![image](https://github.com/user-attachments/assets/5f74c6e8-4f7e-4884-8998-8a2268568d52)
+![image](https://github.com/user-attachments/assets/51945c72-7e68-4f8c-85f8-ac0dca222e0b)
 
 # Cancelling Jobs
   - **a.** Go to the main menu
 
   - **b.** Select the View/Cancel jobs button
 
-  ![image](https://github.com/user-attachments/assets/4ce0532f-50a0-462f-a9c7-1fcc3fa974ab)
+  ![image](https://github.com/user-attachments/assets/9491aa10-9b48-42c8-8907-f05f24c955a2)
 
   - **c.** Type in the job id of the job you want to cancel into the box
+  ![image](https://github.com/user-attachments/assets/e7fe307b-a3a4-4d86-bb1b-bef822524092)
+  ![image](https://github.com/user-attachments/assets/ab43f888-9bbb-4f80-b1ed-62f2b310944a)
+
 
   - **d.** Press cancel
+  ![image](https://github.com/user-attachments/assets/a43c13ef-a496-4510-9664-6e5571aa15eb)
+
+  - **e.** Press Update Job Queue. Your cancelled job should disappear from the queue if it cancelled successfully.
