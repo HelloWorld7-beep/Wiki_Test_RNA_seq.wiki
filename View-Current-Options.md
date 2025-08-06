@@ -30,5 +30,5 @@ The view current options page can be used to:
 
 **2c. Select View Current Data to view what raw data is being used as input**
 
-![image](https://github.com/user-attachments/assets/4923e21c-555b-4a83-9b2f-32173c73a5b9)
+![image](https://github.com/user-attachments/assets/8fe4e512-da28-4f55-bdad-0253dc504d24)
 
