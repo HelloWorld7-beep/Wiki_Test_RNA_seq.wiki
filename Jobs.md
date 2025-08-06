@@ -19,26 +19,20 @@ Jobs contain info on:
   - **a.** Go to the main menu
 
   - **b.** Select the View/Cancel jobs button
+    ![image](https://github.com/user-attachments/assets/9491aa10-9b48-42c8-8907-f05f24c955a2)
 
-  ![image](https://github.com/user-attachments/assets/9491aa10-9b48-42c8-8907-f05f24c955a2)
+  - **c.** View the job<br />
+    The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job,   the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
+    ![image](https://github.com/user-attachments/assets/097424dd-539b-47fc-b742-5e6cba094297)
 
-  - **c.** View the job
-
-The job status page will show you the jobs that are currently in the queue. They include the job id, your username, allocation id, the name of the job, the nodes, cpus, time limit for the job, job status, and the time that the job has currently run for.
-
-![image](https://github.com/user-attachments/assets/097424dd-539b-47fc-b742-5e6cba094297)
-
-  - **d.** Update the job status page
-
-The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. 
-
-![image](https://github.com/user-attachments/assets/51945c72-7e68-4f8c-85f8-ac0dca222e0b)
+  - **d.** Update the job status page<br />
+    The job status page is static, so it must be manually updated by pressing the Update Job Queue button. If you press the button and a job has disappeared, this likely means the job has finished running. 
+    ![image](https://github.com/user-attachments/assets/51945c72-7e68-4f8c-85f8-ac0dca222e0b)
 
 # Cancelling Jobs
   - **a.** Go to the main menu
 
   - **b.** Select the View/Cancel jobs button
-
   ![image](https://github.com/user-attachments/assets/9491aa10-9b48-42c8-8907-f05f24c955a2)
 
   - **c.** Type in the job id of the job you want to cancel into the box
