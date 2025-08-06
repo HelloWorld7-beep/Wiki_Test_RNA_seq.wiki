@@ -28,7 +28,7 @@ The view current options page can be used to:
 ***
 
 
-**2c. Select View Current Data to view what raw data is being used as input**
+**2c. Select View Current Data to view what raw data is being used as input and what files have been output**
 
 ![image](https://github.com/user-attachments/assets/8fe4e512-da28-4f55-bdad-0253dc504d24)
 
