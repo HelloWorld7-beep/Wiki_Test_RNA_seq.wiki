@@ -23,6 +23,6 @@ Errors that occur when trying to run a job.
 Errors that occur during setup or after running a job that may be seen in the error logs.
 | Error | Solution |
 | --- | --- |
-| [0] Unable to get the allocation id or email with the username {}.| Make sure you typed in your ACCESS id correctly and re-enter it or manually type in your allocation or email. Additionally, if you are in a python environment, there can be issues automatically getting your id and email.
-|[1 - 6] slurmstepd: error: *** JOB ##### ON #### CANCELLED AT 2025-07-30T11:23:54 DUE TO TIME LIMIT *| In the header of the script, increase the amount of time|
-|[1 - 6] slurmstepd: error: Detected 1 oom_kill event in StepId=#######.batch. Some of the step tasks have been OOM Killed| In the header of the script, change the amount of memory or use a wholenode partition instead of shared.|
+| [0] Unable to get the allocation id or email with the username {}.| Make sure you typed in your ACCESS id correctly and re-enter it or manually type in your allocation or email. <br />If you are in a python environment, there can be issues automatically getting your id and email.
+|[1 - 6] slurmstepd: error: *** JOB ##### ON #### CANCELLED AT 2025-07-30T11:23:54 DUE TO TIME LIMIT *| Increase the amount of time under Edit Options for the step you are running and press submit.|
+|[1 - 6] slurmstepd: error: Detected 1 oom_kill event in StepId=#######.batch. Some of the step tasks have been OOM Killed| Increase the number of tasks or use a wholenode node type instead of shared for the step you are running and press submit.|
